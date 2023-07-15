@@ -1,4 +1,4 @@
-We deploy using Docker containers. The corresponding Dockerfiles and docker-compose files are available in the repository. When having to start the application locally, use `docker-comppose up -d` in the file of the docker compose file. To stop the locally executed containers do `docker-compose down.`
+We deploy using Docker containers. The corresponding Dockerfiles and docker-compose files are available in the repository. When having to start the application locally, use `docker-compose up -d` in the file of the docker compose file. To stop the locally executed containers do `docker-compose down.`
 
 Then we configured a resource group in Azure right from the starting page and added a container registry.
 
