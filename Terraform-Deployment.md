@@ -1,6 +1,6 @@
 # Setup
-1. Terraform [herunterladen](https://developer.hashicorp.com/terraform/downloads)
-2. (zumindest bei Windows: `.exe` in irgendeinen Ordner packen und zu `PATH` hinzufügen)
+1. Download [Terraform](https://developer.hashicorp.com/terraform/downloads)
+2. (at least for Windows: Move `.exe` into a folder and add it to `PATH`)
 
 # Deploy
 Initialize Terraform in the /application directory. This sets up the backend and downloads provider plugins.
