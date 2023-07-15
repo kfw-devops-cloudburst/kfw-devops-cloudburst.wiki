@@ -9,3 +9,8 @@ Finally, you need to build the images cross-platform and upload to the registry.
 ```bash
 docker buildx bake --set mongo-seed.platform=linux/amd64,linux/arm64 --set api.platform=linux/amd64,linux/arm64 --set frontend.platform=linux/amd64,linux/arm64 --push
 ```
+
+To pull the latest image from the container registry, use
+```bash
+docker pull acrmanual.azurecr.io/api
+```
