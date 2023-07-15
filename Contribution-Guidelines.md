@@ -1,0 +1,3 @@
+- never commit to the main branch (this should also not be possible per branch protection)
+- for everything you do: create an issue and assign everyone working on it
+- document what do change/add in the Wiki in GitHub
