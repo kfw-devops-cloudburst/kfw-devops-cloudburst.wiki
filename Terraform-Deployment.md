@@ -1,6 +1,7 @@
 Terraform is an open-source infrastructure as code (IaC) software tool that enables developers to define and provision data center infrastructure using a declarative configuration language. It helps manage a wide range of service providers as well as custom in-house solutions, enabling consistent, reproducible machine environments for development, staging, and production.
 
 # Setup
+0. The Azure setup needs to be completed beforehand.
 1. Download [Terraform](https://developer.hashicorp.com/terraform/downloads)
 2. (at least for Windows: Move `.exe` into a folder and add it to `PATH`)
 
