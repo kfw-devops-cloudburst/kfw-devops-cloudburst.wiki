@@ -1,0 +1,1 @@
+To connect with the azure database, we changed the mongo-seed container to use the corresponding mongo uri for authentication.
